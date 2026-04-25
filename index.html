@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student AI Chatbot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>Student AI Chatbot</h1>
+        <p>A friendly college assistant for engineering questions.</p>
+      </div>
+      <button id="themeToggle" class="theme-toggle">Dark mode</button>
+    </header>
+
+    <main class="chat-window">
+      <div id="chatLog" class="chat-log"></div>
+      <div id="typingIndicator" class="typing-indicator hidden">Bot is typing...</div>
+    </main>
+
+    <form id="chatForm" class="composer">
+      <input id="messageInput" type="text" placeholder="Ask about DBMS, OS or Java examples..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
